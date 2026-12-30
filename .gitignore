@@ -1,0 +1,48 @@
+﻿# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/.user.yml
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data / exports (local artifacts)
+data/
+*.csv
+*.parquet
+*.log
+
+# Keys
+*.p8
+*.pem
+*.key
