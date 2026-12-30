@@ -4,6 +4,7 @@ pandas==3.1.2
 SQLAlchemy==2.1.10
 psycopg[binary]==3.3.11
 snowflake-connector-python==5.4.0
+dbt-core==1.12.8
 dbt-snowflake==1.12.6
 streamlit==1.69.0
 prefect==3.9.9
